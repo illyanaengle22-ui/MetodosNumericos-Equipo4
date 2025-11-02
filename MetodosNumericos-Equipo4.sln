@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MetodosNumericos-Equipo4", "MetodosNumericos-Equipo4\MetodosNumericos-Equipo4.csproj", "{56A695BF-FFA0-469C-954C-D9045638A4EE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemasDeEcaucionesLineales", "SistemasDeEcaucionesLineales\SistemasDeEcaucionesLineales.csproj", "{136282AB-9E62-4503-8371-C1E23FE56BF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaicesdePolinomios", "RaicesdePolinomios\RaicesdePolinomios.csproj", "{F50A78E8-E901-4382-BFB9-967BA5629178}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Regula-falsi", "..\Regula-Falsi\Regula-falsi\Regula-falsi.csproj", "{05283DD2-2D10-4BDB-82EE-3AF15F7AB893}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BISECCION", "..\Biseccion\BISECCION\BISECCION.csproj", "{F340ADFA-02D6-40A7-8BC5-F7BDC9A9378E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56A695BF-FFA0-469C-954C-D9045638A4EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56A695BF-FFA0-469C-954C-D9045638A4EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56A695BF-FFA0-469C-954C-D9045638A4EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56A695BF-FFA0-469C-954C-D9045638A4EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{136282AB-9E62-4503-8371-C1E23FE56BF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{136282AB-9E62-4503-8371-C1E23FE56BF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{136282AB-9E62-4503-8371-C1E23FE56BF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{136282AB-9E62-4503-8371-C1E23FE56BF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F50A78E8-E901-4382-BFB9-967BA5629178}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F50A78E8-E901-4382-BFB9-967BA5629178}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F50A78E8-E901-4382-BFB9-967BA5629178}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F50A78E8-E901-4382-BFB9-967BA5629178}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05283DD2-2D10-4BDB-82EE-3AF15F7AB893}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05283DD2-2D10-4BDB-82EE-3AF15F7AB893}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05283DD2-2D10-4BDB-82EE-3AF15F7AB893}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05283DD2-2D10-4BDB-82EE-3AF15F7AB893}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F340ADFA-02D6-40A7-8BC5-F7BDC9A9378E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F340ADFA-02D6-40A7-8BC5-F7BDC9A9378E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F340ADFA-02D6-40A7-8BC5-F7BDC9A9378E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F340ADFA-02D6-40A7-8BC5-F7BDC9A9378E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BBCCC297-B26F-4BF8-ABF1-B7D765940D3D}
+	EndGlobalSection
+EndGlobal
